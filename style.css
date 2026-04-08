@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at center, #000 60%, #020202 100%);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+canvas {
+  display: block;
+}
+
+h1, p {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-family: 'Arial', sans-serif;
+}
